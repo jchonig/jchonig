@@ -19,4 +19,7 @@ Of course, I modified his script.
   template as the source of the README.md
 * I do a couple different GitHub GraphGL queries, and do them separately.
 * I don't have a blog, so I removed that and some other stuff.
-* I skip archived repositories.
+* I skip archived repositories and list only repos I own.
+* I list the latest release of each repo in a Recent releases section.
+* GraphQL queries retry transient errors (HTTP 429/5xx, network
+  failures) with exponential backoff.
