@@ -26,6 +26,15 @@ images developed by
 | [The Things Network Ithaca](https://github.com/IthacaThings) ![Avatar](https://avatars.githubusercontent.com/u/19751151?s=40&v=4) | Building a free, open source community-owned IoT network for Ithaca and Tompkins County, NY |
 | [The Things Network New York](https://github.com/things-nyc) ![Avatar](https://avatars.githubusercontent.com/u/19333054?s=40&v=4) | Deploying The Things Network in New York City |
 
+## Recent releases
+
+* 2026-11-27: [ha_cyberq v0.4.1](https://github.com/jchonig/ha_cyberq/releases/tag/v0.4.1)
+* 2026-10-25: [bitx-gps-station v0.2.0](https://github.com/jchonig/bitx-gps-station/releases/tag/v0.2.0)
+* 2026-08-13: [lincstation_leds v0.9.5](https://github.com/jchonig/lincstation_leds/releases/tag/v0.9.5)
+* 2026-06-30: [fetchbox v0.4.13](https://github.com/jchonig/fetchbox/releases/tag/v0.4.13)
+* 2026-06-25: [allstar-yaamon YAAMon 0.4.14](https://github.com/jchonig/allstar-yaamon/releases/tag/v0.4.14)
+* 2022-02-19: [tempest_influx v1.0.0](https://github.com/jchonig/tempest_influx/releases/tag/v1.0.0)
+
 ## Repositories
 
 ### Repositories I own
@@ -61,7 +70,6 @@ images developed by
 | [pushbullet](https://github.com/jchonig/pushbullet) | A small python script to send pushbullet notifications | 4 |
 | [rak7200_config](https://github.com/jchonig/rak7200_config) | A tool to configure a RAK7200 | 6 |
 | [tempest_influx](https://github.com/jchonig/tempest_influx) | Go program to convert WeatherFlow Tempest WX UDP broadcasts to influx wire protocol | 3 |
-| [things-nyc.github.io](https://github.com/things-nyc/things-nyc.github.io) | Website for TheThingsNetwork NYC | 2 |
 | [workflows](https://github.com/jchonig/workflows) | Shared workflows | 0 |
 
 ### Repositories I forked
