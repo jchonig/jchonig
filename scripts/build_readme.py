@@ -63,12 +63,23 @@ def repo_parser(result, data):
     repos = {}
 
     for repo in data:
-        if repo["nameWithOwner"].startswith("FRC5254"):
+        if repo["isArchived"] or repo["nameWithOwner"].startswith("FRC5254"):
             continue
         repos[repo["nameWithOwner"]] = repo
 
     result.setdefault("repos", {})
     result["repos"].update(repos)
+
+URL_RE = re.compile(r"(?<![<(])(https?://[^\s<>()|]+)")
+
+def cell(value):
+    """ Make a value safe for a Markdown table cell """
+
+    text = " ".join(str(value or "").split())
+    if not text:
+        return "\u2014"
+    text = text.replace("|", "\\|")
+    return URL_RE.sub(r"<\1>", text)
 
 def make_query(query, after_cursor=None):
     """ Insert the cursor into the query """
@@ -122,7 +133,11 @@ def main():
     # Set up our environment to find the template
     j2_env = jinja2.Environment(loader=jinja2.FileSystemLoader(
         os.path.join(root, "templates"),
-        followlinks=True))
+        followlinks=True),
+        trim_blocks=True,
+        lstrip_blocks=True,
+        keep_trailing_newline=True)
+    j2_env.filters["cell"] = cell
     template = "README.md.j2"
 
     params = {

@@ -1,6 +1,7 @@
 # How I implemented a dynamic GitHub README.md with GitHub Workflows
 
-Basically I copied [Simon Wilson's](https://github.com/simonw) work, read about it on [his blog
+Basically I copied [Simon Wilson's](https://github.com/simonw) work,
+read about it on [his blog
 post](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/).
 
 This is really cool in a couple of ways.
@@ -14,6 +15,8 @@ python script to rebuild my README.md.
 
 Of course, I modified his script.
 
-* I use [jinja2](https://jinja.palletsprojects.com/en/2.11.x/) template as the source of the README.md
+* I use a [jinja2](https://jinja.palletsprojects.com/en/2.11.x/)
+  template as the source of the README.md
 * I do a couple different GitHub GraphGL queries, and do them separately.
 * I don't have a blog, so I removed that and some other stuff.
+* I skip archived repositories.

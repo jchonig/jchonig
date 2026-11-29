@@ -19,33 +19,38 @@ images developed by
 * [GitHub](https://github.com/jchonig)
 * [LinkedIn](https://www.linkedin.com/in/jchonig/)
 
-{% if orgs -%}
+{% if orgs %}
 ## My Organizations
+
 | Name | Description |
-|---|---|
-  {% for org in orgs.values()|sort(attribute="name") -%}
-| [{{ org.name }}]({{ org.url }}) ![Avatar]({{ org.avatarUrl }}) | {{ org.description }} |
-  {% endfor -%}
-{% endif -%}
+| --- | --- |
+{% for org in orgs.values()|sort(attribute="name") %}
+| [{{ org.name }}]({{ org.url }}) ![Avatar]({{ org.avatarUrl }}) | {{ org.description|cell }} |
+{% endfor %}
 
-{% if repos -%}
+{% endif %}
+{% if repos %}
 ## Repositories
-### Repositories I own
-| Name | Description | Stars |
-|---|---|---|
-  {% for repo in repos.values()|sort(attribute="name") if not repo.isFork -%}
-| [{{ repo.name }}]({{ repo.url }}) | {{ repo.description }} | {{ repo.stargazers.totalCount }} |
-  {% endfor -%}
-### Repositories I forked
-| Name | Description | Parent |
-|---|---|---|
-  {% for repo in repos.values()|sort(attribute="name") if repo.isFork -%}
-| [{{ repo.name }}]({{ repo.url }}) | {{ repo.description }} | [{{repo.parent.nameWithOwner }}]({{ repo.parent.url }}) |
-  {% endfor -%}
-{% endif -%}
 
+### Repositories I own
+
+| Name | Description | Stars |
+| --- | --- | --- |
+{% for repo in repos.values()|sort(attribute="name") if not repo.isFork %}
+| [{{ repo.name }}]({{ repo.url }}) | {{ repo.description|cell }} | {{ repo.stargazers.totalCount }} |
+{% endfor %}
+
+### Repositories I forked
+
+| Name | Description | Parent |
+| --- | --- | --- |
+{% for repo in repos.values()|sort(attribute="name") if repo.isFork %}
+| [{{ repo.name }}]({{ repo.url }}) | {{ repo.description|cell }} | [{{ repo.parent.nameWithOwner }}]({{ repo.parent.url }}) |
+{% endfor %}
+
+{% endif %}
 ---
 
 [How this works](https://github.com/jchonig/jchonig/blob/master/HowThisWorks.md).
 
-<a href="https://github.com/jchonig/jchonig/actions"><img src="https://github.com/jchonig/jchonig/workflows/Build%20README/badge.svg" align="right" alt="Build README"></a>
+[![Build README](https://github.com/jchonig/jchonig/workflows/Build%20README/badge.svg)](https://github.com/jchonig/jchonig/actions)

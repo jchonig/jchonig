@@ -32,6 +32,8 @@ jobs:
       run: |-
         python scripts/build_readme.py
         cat README.md
+    - name: Lint README
+      run: npx --yes markdownlint-cli2@0.24.2 README.md
     - name: Commit and push if README changed
       run: |-
         git diff
