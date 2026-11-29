@@ -29,6 +29,14 @@ images developed by
 {% endfor %}
 
 {% endif %}
+{% if releases %}
+## Recent releases
+
+{% for release in releases %}
+* {{ release.published_day }}: [{{ release.repo }} {{ release.name }}]({{ release.url }})
+{% endfor %}
+
+{% endif %}
 {% if repos %}
 ## Repositories
 
