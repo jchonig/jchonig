@@ -28,10 +28,10 @@ images developed by
 
 ## Recent releases
 
-* 2026-11-27: [ha_cyberq v0.4.1](https://github.com/jchonig/ha_cyberq/releases/tag/v0.4.1)
+* 2026-11-30: [fetchbox v0.5.0](https://github.com/jchonig/fetchbox/releases/tag/v0.5.0)
+* 2026-11-30: [ha_cyberq v0.5.1](https://github.com/jchonig/ha_cyberq/releases/tag/v0.5.1)
 * 2026-10-25: [bitx-gps-station v0.2.0](https://github.com/jchonig/bitx-gps-station/releases/tag/v0.2.0)
 * 2026-08-13: [lincstation_leds v0.9.5](https://github.com/jchonig/lincstation_leds/releases/tag/v0.9.5)
-* 2026-06-30: [fetchbox v0.4.13](https://github.com/jchonig/fetchbox/releases/tag/v0.4.13)
 * 2026-06-25: [allstar-yaamon YAAMon 0.4.14](https://github.com/jchonig/allstar-yaamon/releases/tag/v0.4.14)
 * 2022-02-19: [tempest_influx v1.0.0](https://github.com/jchonig/tempest_influx/releases/tag/v1.0.0)
 
@@ -58,9 +58,7 @@ images developed by
 | [ha_blueprints](https://github.com/jchonig/ha_blueprints) | Home Assistant blueprints | 0 |
 | [ha_cyberq](https://github.com/jchonig/ha_cyberq) | BBQ Guru Cyberq Cloud and WiFi integration for HomeAssistant | 7 |
 | [homebrew-casks](https://github.com/jchonig/homebrew-casks) | My personal homebrew casks | 0 |
-| [homebrew-conman](https://github.com/jchonig/homebrew-conman) | Homebrew formula | 0 |
 | [honig.net](https://github.com/jchonig/honig.net) | honig.net website | 0 |
-| [hubitat](https://github.com/jchonig/hubitat) | Hubitat apps and drivers | 0 |
 | [jchonig](https://github.com/jchonig/jchonig) | A special repository to automatically generate my GitHub README.md | 0 |
 | [mlinux-be](https://github.com/jchonig/mlinux-be) | Containerized build environment for MultiTech mLinux | 2 |
 | [n2vlv](https://github.com/jchonig/n2vlv) | N2VLV website | 0 |
@@ -76,12 +74,10 @@ images developed by
 
 | Name | Description | Parent |
 | --- | --- | --- |
-| [brands](https://github.com/jchonig/brands) | 🎨 Brands for Home Assistant | [home-assistant/brands](https://github.com/home-assistant/brands) |
 | [Catena-Sketches](https://github.com/jchonig/Catena-Sketches) | Top-level Arduino sketches for the MCCI Catena family of IoT LPWA Devices | [mcci-catena/Catena-Sketches](https://github.com/mcci-catena/Catena-Sketches) |
 | [conduit-mfg](https://github.com/jchonig/conduit-mfg) | Manufacturing instructions for deploying Conduits with Ansible | [terrillmoore/conduit-mfg](https://github.com/terrillmoore/conduit-mfg) |
 | [docker-netbox](https://github.com/jchonig/docker-netbox) | — | [linuxserver/docker-netbox](https://github.com/linuxserver/docker-netbox) |
 | [graywolf](https://github.com/jchonig/graywolf) | A fully-featured APRS stack with modern web UI | [chrissnell/graywolf](https://github.com/chrissnell/graywolf) |
-| [home-assistant](https://github.com/jchonig/home-assistant) | :house_with_garden: Open source home automation that puts local control and privacy first | [home-assistant/core](https://github.com/home-assistant/core) |
 | [homebrew-core](https://github.com/jchonig/homebrew-core) | 🍻 Default formulae for the missing package manager for macOS (or Linux) | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) |
 | [lincstation_leds](https://github.com/jchonig/lincstation_leds) | Daemon to set the Lincstation N2 LEDs on Linux other than Unraid | [fazalmajid/lincstation_leds](https://github.com/fazalmajid/lincstation_leds) |
 | [RAK811-tracker](https://github.com/jchonig/RAK811-tracker) | RAK811 ultra fast TTN Mapper node example | [jpmeijers/RAK811-tracker](https://github.com/jpmeijers/RAK811-tracker) |
