@@ -28,8 +28,8 @@ images developed by
 
 ## Recent releases
 
+* 2026-12-05: [ha_cyberq v0.6.0](https://github.com/jchonig/ha_cyberq/releases/tag/v0.6.0)
 * 2026-11-30: [fetchbox v0.5.0](https://github.com/jchonig/fetchbox/releases/tag/v0.5.0)
-* 2026-11-30: [ha_cyberq v0.5.1](https://github.com/jchonig/ha_cyberq/releases/tag/v0.5.1)
 * 2026-10-25: [bitx-gps-station v0.2.0](https://github.com/jchonig/bitx-gps-station/releases/tag/v0.2.0)
 * 2026-08-13: [lincstation_leds v0.9.5](https://github.com/jchonig/lincstation_leds/releases/tag/v0.9.5)
 * 2026-06-25: [allstar-yaamon YAAMon 0.4.14](https://github.com/jchonig/allstar-yaamon/releases/tag/v0.4.14)
